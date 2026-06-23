@@ -1,0 +1,27 @@
+# Visual Studio build and cache directories
+.vs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Compilation output
+*.obj
+*.log
+*.tlog
+*.lastbuildstate
+*.pdb
+*.idb
+*.ilk
+*.exe
+*.sdf
+*.opensdf
+*.db
+*.ipch
